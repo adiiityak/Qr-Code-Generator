@@ -1,0 +1,5 @@
+{
+  "name": "QR Code Generator",
+  "description": "A modern, easy-to-use QR code generator that allows users to create custom QR codes. Features include real-time generation, color customization, and downloading in multiple formats (PNG, JPG, SVG) for various use cases.",
+  "requestFramePermissions": []
+}
